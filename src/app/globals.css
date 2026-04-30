@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+background: -webkit-linear-gradient(180deg, rgb(0, 0, 0), rgb(42, 43, 82) 100%);
+background: -moz-linear-gradient(180deg, rgb(0, 0, 0), rgb(78, 78, 131) 100%);
+background: linear-gradient(180deg, rgb(0, 0, 0), rgb(35, 36, 82) 100%);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
